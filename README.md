@@ -4,7 +4,7 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 Aspiring Cloud & DevOps Engineer
 --------------------------------
 
-I'm an 3rd-year Computer Science student with a strong focus on Computer Science, Cloud Computing, and DevOps. I enjoy building scalable applications, automating workflows, and learning how reliable infrastructure works behind the scenes. Currently looking for Cloud or DevOps internship opportunities where I can learn from real-world systems and contribute to impactful projects.
+I'm an 3rd-year Computer Science student with a strong focus on Cloud Computing, and DevOps. I enjoy building scalable applications, automating workflows, and learning how reliable infrastructure works behind the scenes. Currently looking for Cloud or DevOps internship opportunities where I can learn from real-world systems and contribute to impactful projects.
 
 *   ✉️  You can contact me at [pawarit.toopamaeng@gmail.com](mailto:pawarit.toopamaeng@gmail.com)
 *   🧠  I'm currently learning Deploying scalable apps on Kubernetes, automating workflows with Terraform & GitLab CI/CD, and observability with Prometheus & Grafana
